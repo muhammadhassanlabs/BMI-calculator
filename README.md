@@ -62,6 +62,7 @@ Category : Normal Weight
 
 ## Author
 
-Muhammad Hassan
+Muhammad Hassan Mussana
+
  AI Engineer | Python Developer | Passionate about AI, Robotics, and Software Development
 
